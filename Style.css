@@ -1,0 +1,289 @@
+:root {
+--green-color: #4CAF4F;
+--silver-color: #F5F7FA;
+--grey-color: #4D4D4D;
+--natural-color: #263238;
+--neutral-grey-color: #717171;
+}
+
+.nexcent::before {
+content: url("Icon/nexlogo.svg");
+}
+
+.nexcent {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--natural-color);
+}
+
+body {
+    margin: 0 0px;
+}
+
+
+.wrapper {
+    max-width: 1002px; 
+    margin: 0 auto;   
+    
+}
+
+.nexcent-section {
+    display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 70px;
+}
+
+.nexcent-section ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 30px;
+
+}
+
+.nexcent-section ul li a {
+   text-decoration: none; 
+   color: var(--grey-color);
+   font-size: 10px;
+   font-weight: 500;
+   
+}
+
+.nexcent-section ul li a.btn-green,
+.btn-green {
+    padding: 8px 20px;
+    background-color: var(--green-color);
+    color: #fff;
+    display: inline-block;
+}
+
+header .illustration-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 60px;
+    background-color: var(--silver-color);
+}
+
+header .illustration-section .left h1 {
+    color: var(--grey-color);
+    font-size: 55px;
+    font-weight: 500;
+    margin: 0;
+    
+}
+
+header .illustration-section .left h2 {
+  color: var(--green-color);
+    font-size: 55px;
+    font-weight: 500;
+    margin: 0;  
+}
+
+header .illustration-section .left p {
+    color: var(--neutral-grey-color);
+    font-size: 15px;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+/* end of header section*/
+
+h3 {
+    color: var(--grey-color);
+    font-size: 35px;
+    line-height: 42px;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+h3.greens {
+    color: var(--green-color);
+    margin-top: 0;
+    
+}
+
+.our-client-heading {
+    text-align: center;
+}
+
+ p {
+    font-size: 12px;
+    color: var(--neutral-grey-color);
+    font-weight: 400;
+    line-height: 15px;
+    
+}
+
+.our-client-icons {
+    display: flex;
+  justify-content: space-between;  
+  align-items: center;
+  margin-left: 60px;
+  margin-right: 60px;
+}
+
+.logo-icon img {
+    width: 100vh;
+    height: 100%;
+}
+
+/* end of our client */
+
+.community .community-info {
+    text-align: center;
+}
+
+.community-baseline {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+    padding: 0 0px;
+}
+
+.community-icons {
+    width: 200px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 5px 5px;
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.125);
+    margin: 0 20px;
+
+}
+
+.icon-baseline h5 {
+     color: var(--grey-color);
+    font-size: 30px;
+    line-height: 42px;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* end of community section */
+
+.wrapper .pixel {
+    display: flex;
+    align-items: center;
+    margin: 30px;
+}
+
+.pixelgrade .left img {
+
+    width: 55vh;
+    height: 55%;
+}
+
+.pixelgrade .right {
+   width: 500px;
+}
+
+
+/*end of pixelgrade */
+
+
+.local {
+    background-color: var(--silver-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   padding: 20px 45px;
+   margin: 30px;
+   gap: 0px;
+}
+
+
+.local .right  {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.local .right .joint-members {
+    display: flex;
+   margin: 35px;  
+    gap: 15px;
+    flex-direction: column;
+}
+
+.members { 
+    position: relative;  
+    
+}
+
+.local
+.members .info p{
+    font-size: 15px;
+    font-weight: 600px;
+}
+
+.members .info p,
+.members .info h1{
+    margin: 6px;
+   
+}
+.members-icon {
+    position: absolute;
+    top: 20px;
+    left: -60px;
+}
+
+.members-icon img {
+    width: 8vh;
+    height: 25%;
+
+
+}
+
+/*end of local section*/
+
+footer .wrapper .site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 60px;
+}
+
+
+footer .wrapper .right {
+    width: 540px;
+}
+
+footer .wrapper .left img {
+    width: 40vh;
+    height: 100%;
+}
+
+
+/* end of footer section */
+
+@media (max-width: 1000px) {
+.pixelgrade .left img {
+    width: 25vh;
+    height: 50%;
+}
+
+.wrapper .pixel {
+    padding-left: 100px;
+}
+
+.pixelgrade .right {
+    width: 450px;
+    margin-right: 50px;
+}
+
+
+
+.members-icon img {
+    width: 3vh;
+    height: 25%;
+}
+
+footer .wrapper .left img {
+    width: 28vh;
+    height: 100%;
+}
+
+}
